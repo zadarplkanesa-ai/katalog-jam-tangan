@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arloji Hub - Jam Tangan Mewah</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rolexGreen: '#006039',
+                        rolexGold: '#B3995D',
+                        luxuryDark: '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="text-gray-900 font-sans">
+
+    <!-- NAVBAR -->
+    <nav class="bg-luxuryDark text-white sticky top-0 z-50 border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="text-2xl font-bold tracking-widest text-rolexGold">ARLOJI HUB</div>
+            <div class="hidden md:flex space-x-8 font-medium text-sm tracking-wider">
+                <a href="#" class="hover:text-rolexGold transition">BERANDA</a>
+                <a href="#" class="hover:text-rolexGold transition">KOLEKSI</a>
+                <a href="#" class="hover:text-rolexGold transition">JUAL JAM</a>
+                <a href="#" class="hover:text-rolexGold transition">TENTANG KAMI</a>
+            </div>
+            <div>
+                <a href="#" class="bg-rolexGold hover:bg-yellow-600 text-luxuryDark font-bold px-5 py-2.5 rounded text-sm transition">Hubungi Spesialis</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="luxury-hero relative text-white overflow-hidden py-24 md:py-32">
+        <div class="luxury-hero-image absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=2000&q=80')"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-rolexGold font-semibold tracking-widest uppercase text-sm block mb-3">Kurator Rolex Tepercaya</span>
+            <h1 class="text-4xl md:text-6xl font-serif font-bold tracking-tight mb-6 max-w-3xl mx-auto leading-tight">
+                Miliki Kemewahan Abadi di Pergelangan Tangan Anda
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed">
+                Platform eksklusif untuk jual, beli, dan tukar tambah jam tangan Rolex asli. Setiap unit diverifikasi ketat oleh ahli horologi bersertifikat.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#" class="bg-rolexGreen hover:bg-emerald-800 text-white font-bold px-8 py-4 rounded transition tracking-wide text-center">🛍️ Jelajahi Koleksi</a>
+                <a href="#" class="bg-transparent hover:bg-white hover:text-luxuryDark text-white border-2 border-white font-bold px-8 py-4 rounded transition tracking-wide text-center">💰 Jual Rolex Anda</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- VALUE PROPOSITION -->
+    <section class="luxury-values py-16 border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 text-center">
+                <div class="p-4">
+                    <div class="text-rolexGold text-4xl mb-4">🛡️</div>
+                    <h3 class="text-xl font-bold mb-2">100% Keaslian Terjamin</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Setiap jam tangan melalui proses inspeksi menyeluruh dan verifikasi berlapis oleh tim ahli kami.</p>
+                </div>
+                <div class="p-4">
+                    <div class="text-rolexGold text-4xl mb-4">📊</div>
+                    <h3 class="text-xl font-bold mb-2">Harga Pasar Terbaik</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Dapatkan penawaran harga yang adil, transparan, dan kompetitif sesuai tren pasar global aktual.</p>
+                </div>
+                <div class="p-4">
+                    <div class="text-rolexGold text-4xl mb-4">✨</div>
+                    <h3 class="text-xl font-bold mb-2">Transaksi Aman & Bergaransi</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Layanan pengiriman berasuransi penuh ke seluruh Indonesia dengan jaminan garansi toko hingga 2 tahun.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="luxury-collection py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-3xl font-serif font-bold tracking-tight text-gray-900">Koleksi Pilihan Minggu Ini</h2>
+                    <p class="text-gray-700 mt-2">Koleksi Rolex langka dan paling dicari yang siap Anda miliki.</p>
+                </div>
+                <a href="#" class="text-amber-900 font-bold border-b-2 border-amber-800 pb-1 hover:text-amber-700 hover:border-amber-700 transition hidden sm:block">Lihat Semua Kategori &rarr;</a>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Produk 1 -->
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden hover:shadow-md transition">
+                    <div class="h-72 bg-gray-100 relative bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80')">
+                        <span class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-bold px-2.5 py-1 rounded">Tersedia</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-gray-500 font-bold uppercase tracking-wider block mb-1">Ref. 126610LV</span>
+                        <h3 class="text-lg font-bold mb-2">Rolex Submariner Date "Kermit"</h3>
+                        <p class="text-sm text-gray-600 mb-4">Kondisi: Pre-owned (Mint 98%) | Tahun: 2024</p>
+                        <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                            <span class="text-rolexGreen font-extrabold text-lg">Hubungi Kami</span>
+                            <a href="#" class="bg-luxuryDark hover:bg-gray-800 text-white text-xs font-bold px-4 py-2 rounded transition">Detail Produk</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 2 -->
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden hover:shadow-md transition">
+                    <div class="h-72 bg-gray-100 relative bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=80')">
+                        <span class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-bold px-2.5 py-1 rounded">Tersedia</span>
+                    </div>
+                    <div class="p-6">
+                        <span class="text-xs text-gray-500 font-bold uppercase tracking-wider block mb-1">Ref. 116500LN</span>
+                        <h3 class="text-lg font-bold mb-2">Rolex Daytona Stainless Steel</h3>
+                        <p class="text-sm text-gray-600 mb-4">Kondisi: Unworn (Box & Papers) | Tahun: 2023</p>
+                        <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                            <span class="text-rolexGreen font-extrabold text-lg">Hubungi Kami</span>
+                            <a href="#" class="bg-luxuryDark hover:bg-gray-800 text-white text-xs font-bold px-4 py-2 rounded transition">Detail Produk</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produk 3 -->
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden hover:shadow-md transition">
+                    <div class="h-72 bg-gray-100 relative bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=900&q=80')">
+                        <span class="absolute top-4 left-4 bg-red-600 text-white text-xs font-bold px-2.5 py-1 rounded">Terjual</span>
+                    </div>
+                    <div class="p-6 opacity-75">
+                        <span class="text-xs text-gray-500 font-bold uppercase tracking-wider block mb-1">Ref. 126334</span>
+                        <h3 class="text-lg font-bold mb-2">Rolex Datejust 41 Blue Dial</h3>
+                        <p class="text-sm text-gray-600 mb-4">Kondisi: Pre-owned | Tahun: 2022</p>
+                        <div class="flex items-center justify-between border-t border-gray-100 pt-4">
+                            <span class="text-gray-500 font-extrabold text-lg">SOLD</span>
+                            <button disabled class="bg-gray-300 text-gray-600 text-xs font-bold px-4 py-2 rounded cursor-not-allowed">Habis</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-luxuryDark text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h4 class="text-white font-bold tracking-widest text-lg mb-4 text-rolexGold">ARLOJI HUB</h4>
+                    <p class="text-sm leading-relaxed max-w-sm">Butik independen tepercaya untuk transaksi jam tangan mewah. Kenyamanan, keamanan, dan keaslian adalah prioritas utama kami.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold tracking-widest text-lg mb-4">Informasi</h4>
+                    <p class="text-sm leading-relaxed">Hubungi tim Arloji Hub untuk informasi koleksi dan layanan kami.</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-sm text-center">
+                &copy; 2026 Arloji Hub. Hak cipta dilindungi.
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+ 
